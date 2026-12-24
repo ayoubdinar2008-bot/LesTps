@@ -22,4 +22,4 @@ else:
 superieures = [f for f in frequences if f > 80]
 print("Fréquences supérieures à 80 :", superieures)
 
-print("Moyenne :", round(sum(frequences) / len(frequences), 2))
+print("Moyenne :", sum(frequences) / len(frequences), 2)
