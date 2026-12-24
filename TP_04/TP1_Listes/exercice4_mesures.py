@@ -4,7 +4,7 @@ patient_B = [37.1, 38.0, 37.5, 37.3]
 
 mesures = patient_A + patient_B
 print("Listes fusionnées :", mesures)
-print("Moyenne :", (sum(mesures) / len(mesures), 2))
+print("Moyenne :", sum(mesures) / len(mesures), 2))
 print("Maximum :", max(mesures))
 print("Minimum :", min(mesures))
 print("Supérieures à 37.5 :", [m for m in mesures if m > 37.5])
